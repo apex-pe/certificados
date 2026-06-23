@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0;url=https://script.google.com/macros/s/AKfycbyFJAl75r80eP7JiqwHL_B_x6RGzuvAJbM8BLpk5B2GgNbvGQlGh8ZXS4tg4ji9Jrvc/exec">
+  <title>APEX – Plataforma de Constancias</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #1a2f5a;
+      display: flex; align-items: center; justify-content: center;
+      min-height: 100vh; flex-direction: column; gap: 20px;
+    }
+    .logo-wrap { text-align: center; }
+    /* Isologo SVG inline */
+    .iso {
+      width: 90px; height: 90px;
+      animation: pop .5s cubic-bezier(.34,1.56,.64,1) both;
+    }
+    @keyframes pop {
+      from { transform: scale(.4); opacity: 0; }
+      to   { transform: scale(1);  opacity: 1; }
+    }
+    p {
+      color: rgba(255,255,255,.7);
+      font-size: 13px; letter-spacing: .5px;
+      animation: fade 1s ease .3s both;
+    }
+    @keyframes fade { from { opacity:0; } to { opacity:1; } }
+    .bar {
+      width: 160px; height: 4px;
+      background: rgba(255,255,255,.15); border-radius: 4px; overflow: hidden;
+      animation: fade 1s ease .3s both;
+    }
+    .prog {
+      height: 100%; width: 0%;
+      background: linear-gradient(90deg, #00c5dc, #fff);
+      border-radius: 4px;
+      animation: load 1.2s ease .2s forwards;
+    }
+    @keyframes load { to { width: 100%; } }
+  </style>
+</head>
+<body>
+  <div class="logo-wrap">
+    <!-- Isologo APEX SVG (sin imagen externa) -->
+    <svg class="iso" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="100" r="100" fill="white" transform="scale(.5) translate(0,0)"/>
+      <circle cx="50" cy="50" r="46" fill="white"/>
+      <!-- punto cyan -->
+      <circle cx="57" cy="22" r="11" fill="#00c5dc"/>
+      <!-- check azul oscuro -->
+      <path d="M18 55 L38 75 L82 30"
+            stroke="#1a2f5a" stroke-width="12"
+            stroke-linecap="round" stroke-linejoin="round"
+            fill="none"/>
+    </svg>
+  </div>
+  <p>Redirigiendo a la plataforma APEX...</p>
+  <div class="bar"><div class="prog"></div></div>
+
+  <script>
+    // Redirige al terminar la animación
+    setTimeout(function() {
+      window.location.href = "https://script.google.com/macros/s/AKfycbyFJAl75r80eP7JiqwHL_B_x6RGzuvAJbM8BLpk5B2GgNbvGQlGh8ZXS4tg4ji9Jrvc/exec";
+    }, 1300);
+  </script>
+</body>
+</html>
